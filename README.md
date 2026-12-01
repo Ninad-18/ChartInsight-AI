@@ -38,6 +38,7 @@ What this script currently does
 4. Resizes it to 224 × 224 pixels.
 5. Displays the preprocessed image.
 
+Next development step: We can build the actual chart classification module to distinguish between bar charts, line graphs, and pie charts, followed by automated insight generation. 
 
 ## Supported Chart Types
 
