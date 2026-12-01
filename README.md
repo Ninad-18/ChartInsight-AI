@@ -31,6 +31,14 @@ The system analyzes visual representations of data and helps users understand un
 4. Analyze the extracted data.
 5. Generate meaningful insights based on the chart.
 
+What this script currently does
+1. Accepts a JPG/PNG image path.
+2. Loads the chart using OpenCV.
+3. Converts the image into grayscale.
+4. Resizes it to 224 × 224 pixels.
+5. Displays the preprocessed image.
+
+
 ## Supported Chart Types
 
 - Bar Charts
