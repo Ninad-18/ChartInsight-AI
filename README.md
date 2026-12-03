@@ -49,10 +49,4 @@ What this script currently does
 
 To simplify visual data interpretation using machine learning by converting chart images into understandable insights, making data analysis more accessible and efficient.
 
-
-**Project:** ChartInsight AI
-## Author
-**Ninad Patil**
-
-
 Next development step: We can build the actual chart classification module to distinguish between bar charts, line graphs, and pie charts, followed by automated insight generation. 
