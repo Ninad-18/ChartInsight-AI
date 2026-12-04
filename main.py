@@ -27,6 +27,7 @@ def display_image(image, title="Uploaded Chart"):
     plt.show()
 
 
+
 def main():
     image_path = input("Enter chart image path: ")
 
@@ -43,3 +44,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+# basic scriot
