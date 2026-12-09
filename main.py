@@ -7,7 +7,6 @@ import sys
 SUPPORTED_FORMATS = (".jpg", ".jpeg", ".png")
 IMAGE_SIZE = (224, 224)
 
-
 def load_image(image_path):
 
     if not image_path or not image_path.strip():
